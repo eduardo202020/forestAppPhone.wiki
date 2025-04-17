@@ -2,7 +2,7 @@
 
 ![desarrollo agin](https://res.cloudinary.com/jguevaral/image/upload/v1744912693/hwfh8asscimvkhgnqibc.webp)
 
-El **Desarrollo Ágil** es una metodología que favorece la flexibilidad, la colaboración continua con los usuarios y la adaptación rápida a los cambios, lo que lo hace ideal para proyectos en los que los requisitos pueden evolucionar durante el ciclo de desarrollo. En el caso de **ForestApp**, que se trata de una aplicación móvil destinada a la creación de bosques mediante el método Miyawaki, se identifican varias razones clave para adoptar esta metodología:
+Razones clave para adoptar esta metodología:
 
 1. **Evolución de Requisitos**:
    El proyecto está diseñado para ayudar a los usuarios a crear y gestionar proyectos de reforestación, lo cual puede generar una gran variedad de necesidades según la retroalimentación continua. Las expectativas de los usuarios podrían cambiar con el tiempo, y la capacidad de adaptarse rápidamente a estos cambios es crucial para el éxito del proyecto. El desarrollo ágil permite incorporar estas modificaciones de manera continua sin interrumpir el flujo de trabajo.
