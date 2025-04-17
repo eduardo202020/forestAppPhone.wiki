@@ -1,6 +1,6 @@
-
-
 ## Uso de Desarrollo Ágil (Scrum)
+
+![desarrollo agin](https://res.cloudinary.com/jguevaral/image/upload/v1744912693/hwfh8asscimvkhgnqibc.webp)
 
 El **Desarrollo Ágil** es una metodología que favorece la flexibilidad, la colaboración continua con los usuarios y la adaptación rápida a los cambios, lo que lo hace ideal para proyectos en los que los requisitos pueden evolucionar durante el ciclo de desarrollo. En el caso de **ForestApp**, que se trata de una aplicación móvil destinada a la creación de bosques mediante el método Miyawaki, se identifican varias razones clave para adoptar esta metodología:
 
@@ -47,6 +47,10 @@ Para implementar Scrum en **ForestApp**, los siguientes pasos deben seguirse dur
 ### 7. **Repetir el Proceso**
    - **Descripción**: Repetir los pasos anteriores para cada sprint. Con cada iteración, el proyecto mejora y se acerca más a la versión final deseada, con un flujo de trabajo eficiente y adaptado a los requisitos cambiantes de los usuarios.
    - **Acción**: Continuar el ciclo de desarrollo iterativo, mejorando constantemente la funcionalidad y la calidad del proyecto **ForestApp**.
+
+
+![App](https://res.cloudinary.com/jguevaral/image/upload/v1744912693/dmvjmt3vhxrisgqn1tm2.webp)
+
 
 ## Conclusión
 
