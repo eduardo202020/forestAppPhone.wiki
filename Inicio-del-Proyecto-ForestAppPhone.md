@@ -1,1 +1,0 @@
-ForestApp - Plataforma para la creación de bosques mediante la técnica Miyawaki en la Amazonía
