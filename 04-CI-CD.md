@@ -81,4 +81,4 @@ Monitorización | Sentry | Captura de errores en producción. | Firebase Crashly
 
 
 
-![img](https://asset.cloudinary.com/jguevaral/c15f9da9095c3288164352b6cffc2cb1)
+![img](https://res.cloudinary.com/jguevaral/image/upload/v1745677685/expo_cxh7r7.png)
