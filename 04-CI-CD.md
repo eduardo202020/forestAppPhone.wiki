@@ -1,5 +1,3 @@
-![ci/cd](https://testrigor.com/wp-content/uploads/2023/12/CICD-Tools.png)
-
 <html>
 <body>
 
@@ -77,8 +75,7 @@ Monitorización | Sentry | Captura de errores en producción. | Firebase Crashly
 </html>
 
 
-
-
-
-
 ![img](https://res.cloudinary.com/jguevaral/image/upload/v1745677685/expo_cxh7r7.png)
+
+
+![cicd-forestapp](https://res.cloudinary.com/jguevaral/image/upload/v1745677986/cicd_vwkdcb.svg)![ci/cd](https://testrigor.com/wp-content/uploads/2023/12/CICD-Tools.png)
